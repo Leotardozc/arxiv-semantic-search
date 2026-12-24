@@ -114,7 +114,7 @@ def get_matches(
     authors = get_authors(papers)
 
     top_papers = papers
-    citation_counts = get_citation_counts([p.id for p in top_papers]) or {}
+    citation_counts = get_citation_counts([p.id for p in top_papers])
     citation_error = None
     if citation_counts is None:
         citation_error = "Citation counts are temporarily unavailable."
